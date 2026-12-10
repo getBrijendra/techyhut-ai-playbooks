@@ -97,6 +97,7 @@ At the end: a go / no-go decision based on measured numbers, using the approach 
 - [Lead & enquiry triage agent](../customer/lead-and-enquiry-triage-agent.md)
 - [Shipping document agent](../logistics/shipping-document-agent.md)
 - [Automated management reporting agent](../reporting/automated-management-reporting.md)
+- [Contract playbook review agent](../legal/contract-playbook-review-agent.md): the same check-against-the-rules approach for contracts.
 
 ---
 *Built by [Techyhut Solutions](../../README.md#want-one-of-these-for-your-team): custom AI agents in weeks, not quarters.*
