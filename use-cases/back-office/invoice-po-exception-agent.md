@@ -94,6 +94,7 @@ At the end: a go / no-go decision based on measured numbers, using the approach 
 
 ## Related playbooks
 
+- [Lead & enquiry triage agent](../customer/lead-and-enquiry-triage-agent.md)
 - Shipping document agent (coming soon)
 - Automated management reporting (coming soon)
 
