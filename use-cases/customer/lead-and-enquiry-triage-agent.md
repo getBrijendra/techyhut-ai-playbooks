@@ -104,7 +104,7 @@ At the end: a go / no-go decision based on measured numbers, using the approach 
 
 - [Invoice & PO exception agent](../back-office/invoice-po-exception-agent.md)
 - Clienteling agent (coming soon)
-- Automated management reporting (coming soon)
+- [Automated management reporting agent](../reporting/automated-management-reporting.md)
 
 ---
 *Built by [Techyhut Solutions](../../README.md#want-one-of-these-for-your-team): custom AI agents in weeks, not quarters.*
