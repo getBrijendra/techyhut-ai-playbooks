@@ -114,6 +114,7 @@ At the end: a go / no-go decision based on measured numbers, using the approach 
 ## Related playbooks
 
 - [Lead & enquiry triage agent](../customer/lead-and-enquiry-triage-agent.md): its CRM data feeds the marketing performance report.
+- [Clienteling agent](../retail/clienteling-agent.md): its outcomes feed a clienteling performance report.
 - [Invoice & PO exception agent](../back-office/invoice-po-exception-agent.md)
 
 ---

@@ -11,8 +11,9 @@ Written by [Techyhut Solutions](https://techyhutsolutions.com). We build custom 
 | Back office | [Invoice & PO exception agent](use-cases/back-office/invoice-po-exception-agent.md) | Retail, distribution, wholesale, manufacturing |
 | Customer | [Lead & enquiry triage agent](use-cases/customer/lead-and-enquiry-triage-agent.md) | Real estate, hospitality, education, consumer brands |
 | Reporting | [Automated management reporting agent](use-cases/reporting/automated-management-reporting.md) | Retail and consumer groups, marketing, communications, PMO |
+| Retail | [Clienteling agent](use-cases/retail/clienteling-agent.md) | Luxury fashion, watches and jewellery, fragrance and beauty |
 
-More playbooks are being added, covering clienteling, shipping documents, and legal playbook review.
+More playbooks are being added, covering shipping documents, and legal playbook review.
 
 ## Principles behind every playbook
 

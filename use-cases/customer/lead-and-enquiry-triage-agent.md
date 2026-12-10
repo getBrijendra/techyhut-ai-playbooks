@@ -103,7 +103,7 @@ At the end: a go / no-go decision based on measured numbers, using the approach 
 ## Related playbooks
 
 - [Invoice & PO exception agent](../back-office/invoice-po-exception-agent.md)
-- Clienteling agent (coming soon)
+- [Clienteling agent](../retail/clienteling-agent.md)
 - [Automated management reporting agent](../reporting/automated-management-reporting.md)
 
 ---
