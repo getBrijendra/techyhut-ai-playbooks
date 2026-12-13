@@ -6,6 +6,8 @@
 **Typical fit:** Retail and luxury groups, distributors, wholesalers, hospitality, manufacturing: any business with many suppliers and partial deliveries.
 **Pilot time:** 3 weeks
 
+> **New to this domain?** Read the [Procure-to-pay and accounts payable domain guide](../../domain-knowledge/procure-to-pay-and-accounts-payable.md) first: people, processes, documents and terms, with diagrams.
+
 ## The problem
 
 Most finance teams already match invoices to purchase orders (POs) and goods-received notes (GRNs) automatically, in the ERP or with an RPA bot. The clean matches flow through. The rest land in an exception queue, and that is where the time goes.

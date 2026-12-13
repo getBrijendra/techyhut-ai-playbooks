@@ -6,6 +6,8 @@
 **Typical fit:** Freight forwarders, shipping and port agents, 3PLs, importers and distributors, equipment and project-cargo businesses: anyone whose operations team spends the day reading documents and answering "where is my shipment?".
 **Pilot time:** 3 weeks
 
+> **New to this domain?** Read the [Shipping, freight forwarding and trade documents domain guide](../../domain-knowledge/shipping-and-trade-documents.md) first: people, processes, documents and terms, with diagrams.
+
 ## The problem
 
 Every shipment comes with a stack of documents, and most of them arrive by email, in different formats, from different parties:

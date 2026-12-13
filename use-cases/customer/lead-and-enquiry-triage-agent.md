@@ -6,6 +6,8 @@
 **Typical fit:** Property developers and brokers, hotels and resorts, universities and schools, clinics, luxury and consumer brands: any business where enquiries arrive faster than the team can answer them well.
 **Pilot time:** 2–3 weeks
 
+> **New to this domain?** Read the [Lead management and the sales funnel domain guide](../../domain-knowledge/lead-management-and-sales-funnel.md) first: people, processes, documents and terms, with diagrams.
+
 ## The problem
 
 Enquiries arrive from everywhere: website forms, property portals, WhatsApp, Instagram DMs, email, ad lead forms, and call-centre notes. Most teams handle them the same way:

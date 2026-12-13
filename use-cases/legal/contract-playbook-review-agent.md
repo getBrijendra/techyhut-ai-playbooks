@@ -6,6 +6,8 @@
 **Typical fit:** Law firms with high-volume commercial work, in-house legal teams in groups with many suppliers, customers, tenants or distributors, procurement and real-estate teams that handle standard agreements.
 **Pilot time:** 3–4 weeks
 
+> **New to this domain?** Read the [Commercial contracts and legal review domain guide](../../domain-knowledge/commercial-contracts-and-legal-review.md) first: people, processes, documents and terms, with diagrams.
+
 ## The problem
 
 Most contracts a legal team sees are not unusual. NDAs, supplier agreements, distribution and agency agreements, leases, service agreements and SaaS terms arrive every day, usually on the other side's paper. Each one still needs a careful read:

@@ -6,6 +6,8 @@
 **Typical fit:** Luxury fashion, watches and jewellery, fragrance and beauty, premium automotive, private banking: any business where a small number of clients drive most of the revenue and the relationship sits with an advisor.
 **Pilot time:** 3 weeks
 
+> **New to this domain?** Read the [Luxury retail and clienteling domain guide](../../domain-knowledge/luxury-retail-clienteling.md) first: people, processes, documents and terms, with diagrams.
+
 ## The problem
 
 In luxury retail, the top 10–20% of clients usually drive most of the revenue, and they expect to be known personally. Clienteling is how advisors keep that relationship: remembering birthdays and preferences, telling clients about a new arrival before anyone else, and following up after a purchase.

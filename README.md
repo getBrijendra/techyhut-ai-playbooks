@@ -17,6 +17,19 @@ Written by [Techyhut Solutions](https://techyhutsolutions.com). We build custom 
 
 More playbooks are added regularly.
 
+## Domain knowledge
+
+New to a domain? Each playbook has a matching [domain guide](domain-knowledge/README.md) that explains how the work is done today: the people involved, core concepts, processes, documents, regulation and systems, with Mermaid diagrams and a glossary.
+
+| Domain guide | For playbook |
+|---|---|
+| [Procure-to-pay and accounts payable](domain-knowledge/procure-to-pay-and-accounts-payable.md) | [Invoice & PO exception agent](use-cases/back-office/invoice-po-exception-agent.md) |
+| [Lead management and the sales funnel](domain-knowledge/lead-management-and-sales-funnel.md) | [Lead & enquiry triage agent](use-cases/customer/lead-and-enquiry-triage-agent.md) |
+| [Management reporting and KPIs](domain-knowledge/management-reporting-and-kpis.md) | [Automated management reporting agent](use-cases/reporting/automated-management-reporting.md) |
+| [Luxury retail and clienteling](domain-knowledge/luxury-retail-clienteling.md) | [Clienteling agent](use-cases/retail/clienteling-agent.md) |
+| [Shipping, freight forwarding and trade documents](domain-knowledge/shipping-and-trade-documents.md) | [Shipping document agent](use-cases/logistics/shipping-document-agent.md) |
+| [Commercial contracts and legal review](domain-knowledge/commercial-contracts-and-legal-review.md) | [Contract playbook review agent](use-cases/legal/contract-playbook-review-agent.md) |
+
 ## Principles behind every playbook
 
 - [AI agents on top of your existing ERP and CRM](principles/agents-on-top-of-erp.md): no rip-and-replace.

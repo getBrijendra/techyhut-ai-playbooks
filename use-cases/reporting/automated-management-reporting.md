@@ -6,6 +6,8 @@
 **Typical fit:** Retail and consumer groups, marketing and e-commerce teams, communications teams, transformation and PMO offices: any team that rebuilds the same report by hand every week.
 **Pilot time:** 2–3 weeks
 
+> **New to this domain?** Read the [Management reporting and KPIs domain guide](../../domain-knowledge/management-reporting-and-kpis.md) first: people, processes, documents and terms, with diagrams.
+
 ## The problem
 
 Most management reports are built the same way every week:
